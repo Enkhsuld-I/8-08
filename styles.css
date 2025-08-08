@@ -1,0 +1,24 @@
+.red {
+  height: 100vh;
+  background-color: red;
+  color: blue;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+}
+
+.blue {
+  height: 100vh;
+  background-color: blue;
+  color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 100px;
+}
+
+body {
+  display: flex;
+  margin: 0;
+}
